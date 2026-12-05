@@ -14,74 +14,169 @@
 <body>
 
 <h1>Політика конфіденційності EnergyCoordinator</h1>
-<p class="muted">Набуває чинності: 15 листопада 2026 р.</p>
+<p class="muted">Набуває чинності: 5 грудня 2026 р.</p>
 
-<p>EnergyCoordinator — неофіційний застосунок, який показує графіки відключень світла та аварійні відключення за вашими адресами. Застосунок не пов'язаний з АТ «Хмельницькобленерго», АТ «Вінницяобленерго» та іншими енергокомпаніями і не є їхнім продуктом. Дані про графіки та відключення беруться з їхніх офіційних сайтів <a href="https://hoe.com.ua">hoe.com.ua</a> та <a href="https://voe.com.ua">voe.com.ua</a>. У цьому документі пояснено, які дані збирає застосунок, навіщо і як ними можна керувати.</p>
+<p>EnergyCoordinator — неофіційний застосунок, який показує графіки відключень світла та аварійні відключення за вашими адресами. Застосунок не пов'язаний з АТ «Хмельницькобленерго» та іншими енергокомпаніями і не є їхнім продуктом. Дані про графіки та відключення беруться з офіційного сайту АТ «Хмельницькобленерго» — <a href="https://hoe.com.ua">hoe.com.ua</a>. У цьому документі пояснено, які дані збирає застосунок, навіщо і як ними можна керувати.</p>
 
 <h2>Акаунт не потрібен</h2>
+
 <p>У застосунку немає реєстрації та входу. Ми не просимо ім'я, email, номер телефону чи платіжні дані.</p>
 
 <h2>Які дані обробляються</h2>
+
 <ul>
   <li><b>Адреси, які ви додаєте:</b> область, населений пункт, вулиця, номер будинку, ваша назва адреси (наприклад «Дім») і район електромереж (РЕМ). Вони зберігаються на пристрої і передаються на наш сервер, щоб визначити вашу чергу відключень і надсилати сповіщення про зміну графіка та аварійні відключення саме для цих адрес.</li>
+
   <li><b>Токен push-сповіщень (Firebase Cloud Messaging)</b> і тип платформи (Android/iOS). Це випадковий ідентифікатор, за яким сервер надсилає сповіщення на ваш пристрій. Разом з ним сервер зберігає список ваших адрес і черг, на які ви підписані.</li>
+
   <li><b>Налаштування застосунку</b> (нагадування, тихий режим, мова, тема) і завантажені графіки зберігаються тільки на пристрої.</li>
 </ul>
-<p>Застосунок не використовує геолокацію пристрою: адресу ви вводите самі.</p>
+
+<p>Застосунок не запитує доступ до геолокації пристрою: адресу ви вводите самі. IP-адресу може обробляти Google AdMob для приблизного визначення вашого регіону.</p>
 
 <h2>Сторонні сервіси</h2>
+
 <ul>
   <li><b>Google Firebase Cloud Messaging</b> — доставка push-сповіщень.</li>
-  <li><b>Сайти енергокомпаній</b> (hoe.com.ua, voe.com.ua) — щоб визначити чергу та знайти адресу, сервер надсилає їм назву населеного пункту, вулицю й номер будинку, а також текст, який ви вводите під час пошуку населеного пункту чи вулиці. Токен та інші дані про ваш пристрій на ці сайти не передаються.</li>
+
+  <li><b>Сайт енергокомпанії</b> (hoe.com.ua) — щоб визначити чергу та знайти адресу, сервер надсилає на цей сайт назву населеного пункту, вулицю й номер будинку, а також текст, який ви вводите під час пошуку населеного пункту чи вулиці. Токен та інші дані про ваш пристрій на цей сайт не передаються.</li>
+
   <li><b>Хостинг сервера</b> — сервер застосунку розміщено у стороннього хостинг-провайдера.</li>
+
   <li><b>Монобанк</b> — посилання «Задонатити на банку» відкриває сторінку Монобанку в браузері. Донат добровільний, нічого в застосунку не відкриває, а дані платежу обробляє Монобанк, не ми.</li>
+
+  <li>
+    <b>Google AdMob (Google Mobile Ads SDK)</b> — застосунок показує рекламний банер унизу екрана та рекламу за винагороду, яку користувач може переглянути за власним бажанням перед додаванням ще однієї адреси.
+
+    <p>Google AdMob автоматично збирає та обробляє такі дані:</p>
+
+    <ul>
+      <li>Рекламний ідентифікатор пристрою (Android Advertising ID) та App Set ID, якщо вони доступні.</li>
+
+      <li>IP-адресу, за якою можна приблизно визначити регіон перебування користувача.</li>
+
+      <li>Дані про взаємодію із застосунком і рекламою: запуски застосунку, натискання та перегляди відео.</li>
+
+      <li>Діагностичні дані: інформацію про збої, час запуску та швидкодію застосунку.</li>
+    </ul>
+
+    <p>Ці дані використовуються Google для показу та вимірювання ефективності реклами, аналітики й запобігання шахрайству.</p>
+
+    <p>Дані передаються через захищене з'єднання (TLS) та обробляються Google відповідно до його політики конфіденційності:</p>
+
+    <ul>
+      <li><a href="https://policies.google.com/privacy">Політика конфіденційності Google</a></li>
+
+      <li><a href="https://policies.google.com/technologies/partner-sites">Як Google використовує дані із сайтів і застосунків партнерів</a></li>
+    </ul>
+
+    <p>Рекламний ідентифікатор можна скинути або видалити в налаштуваннях Android (Налаштування → Конфіденційність → Реклама).</p>
+
+    <p>Якщо законодавство вимагає отримання згоди користувача (наприклад, у ЄС, ЄЕЗ або Великій Британії), застосунок показує форму згоди Google (User Messaging Platform, UMP). Змінити свій вибір можна в налаштуваннях застосунку, у пункті «Конфіденційність реклами».</p>
+  </li>
 </ul>
+
 <p>Ми не продаємо ваші дані й не передаємо їх третім особам, окрім перелічених сервісів, потрібних для роботи застосунку.</p>
 
+<p>Розробник застосунку не отримує від Google AdMob персональних даних користувачів, а лише знеособлену статистику рекламних показів і доходу.</p>
+
 <h2>Захист даних</h2>
+
 <p>Обмін даними між застосунком і сервером відбувається через захищене з'єднання (HTTPS).</p>
 
 <h2>Зберігання та видалення</h2>
-<p>Дані адреси зберігаються на сервері, поки адреса є у застосунку. Коли ви видаляєте адресу, застосунок повідомляє серверу оновлений список, і сервер видаляє цю адресу з підписок. Щоб видалити всі свої дані, видаліть усі адреси в застосунку, а потім сам застосунок. Після видалення застосунку токен і пов'язані з ним дані автоматично видаляються з сервера невдовзі: щойно сервер спробує надіслати сповіщення і Firebase повідомить, що токен більше не дійсний.</p>
+
+<p>Дані адреси зберігаються на сервері, поки адреса є у застосунку. Коли ви видаляєте адресу, застосунок повідомляє серверу оновлений список, і сервер видаляє цю адресу з підписок. Щоб видалити всі свої дані, які зберігаються на нашому сервері, видаліть усі адреси в застосунку, а потім сам застосунок. Після видалення застосунку токен і пов'язані з ним дані автоматично видаляються з сервера невдовзі: щойно сервер спробує надіслати сповіщення і Firebase повідомить, що токен більше не дійсний.</p>
+
 <p>Сервер щодня робить резервну копію бази даних і зберігає кожну копію 30 днів, тому видалені дані можуть залишатися в резервних копіях до 30 днів, після чого видаляються остаточно.</p>
 
+<p>Дані, зібрані Google AdMob, не зберігаються на сервері застосунку. Їх зберігання та видалення здійснюються Google відповідно до його політики конфіденційності та правил обробки даних.</p>
+
 <h2>Діти</h2>
+
 <p>Застосунок не призначений для дітей до 13 років, і ми свідомо не збираємо їхні дані.</p>
 
 <h2>Зміни політики</h2>
+
 <p>Якщо політика зміниться, ми оновимо цю сторінку і дату набуття чинності вгорі.</p>
 
 <h2>Контакти</h2>
+
 <p>Питання щодо конфіденційності: <a href="mailto:enegrycoordapp@gmail.com">enegrycoordapp@gmail.com</a></p>
 
 <hr>
 
 <h1>EnergyCoordinator Privacy Policy</h1>
-<p class="muted">Effective: November 15, 2026</p>
+<p class="muted">Effective: December 5, 2026</p>
 
-<p>EnergyCoordinator is an unofficial app that shows scheduled and emergency power outages for your addresses. It is not affiliated with or endorsed by JSC Khmelnytskoblenergo, JSC Vinnytsiaoblenergo or any other energy company. Outage data is taken from their official websites <a href="https://hoe.com.ua">hoe.com.ua</a> and <a href="https://voe.com.ua">voe.com.ua</a>.</p>
+<p>EnergyCoordinator is an unofficial app that shows scheduled and emergency power outages for your addresses. It is not affiliated with or endorsed by JSC Khmelnytskoblenergo or any other energy company. Outage data is taken from the official website of JSC Khmelnytskoblenergo — <a href="https://hoe.com.ua">hoe.com.ua</a>.</p>
 
 <h2>No account</h2>
+
 <p>The app has no sign-up or login. We do not ask for your name, email, phone number or payment details.</p>
 
 <h2>Data we process</h2>
+
 <ul>
   <li><b>Addresses you add:</b> region, settlement, street, house number, your label (e.g. "Home") and power grid district. Stored on the device and sent to our server to determine your outage queue and to send schedule-change and emergency outage notifications for these addresses.</li>
+
   <li><b>Push notification token (Firebase Cloud Messaging)</b> and platform (Android/iOS), stored on the server together with your addresses and subscribed queues so that notifications can be delivered.</li>
+
   <li><b>App settings</b> (reminders, quiet hours, language, theme) and downloaded schedules stay on the device only.</li>
 </ul>
-<p>The app does not use device location; you enter addresses yourself.</p>
+
+<p>The app does not request access to your device's location; you enter addresses yourself. Your IP address may be processed by Google AdMob to determine your approximate geographical region.</p>
 
 <h2>Third-party services</h2>
-<p>Google Firebase Cloud Messaging (notifications); energy company websites (hoe.com.ua, voe.com.ua), to which our server sends the settlement, street and house number, plus the text you type when searching for a settlement or street, in order to determine your queue and look up addresses (no token or other device data is sent to them); a third-party hosting provider for our server; and Monobank (the optional "Donate via Monobank" link opens Monobank's page in a browser; donations unlock nothing in the app and payment data is handled by Monobank). We do not sell your data or share it with third parties other than the services listed above.</p>
+
+<p>Google Firebase Cloud Messaging (notifications); the energy company's website (hoe.com.ua), to which our server sends the settlement, street and house number, plus the text you type when searching for a settlement or street, in order to determine your queue and look up addresses (no token or other device data is sent to this website); a third-party hosting provider for our server; and Monobank (the optional "Donate via Monobank" link opens Monobank's page in a browser; donations unlock nothing in the app and payment data is handled by Monobank).</p>
+
+<p><b>Google AdMob (Google Mobile Ads SDK)</b> — the app displays a banner advertisement at the bottom of the screen and optional rewarded advertisements that users may choose to watch before adding an additional address.</p>
+
+<p>Google AdMob automatically collects and processes the following data:</p>
+
+<ul>
+  <li>Android Advertising ID and App Set ID, where available.</li>
+
+  <li>IP address, which may be used to estimate the user's approximate geographical region.</li>
+
+  <li>App and advertising interactions, including app launches, taps and video views.</li>
+
+  <li>Diagnostic data, including crash information, app launch time and performance information.</li>
+</ul>
+
+<p>Google uses this data for advertising, advertising performance measurement, analytics and fraud prevention.</p>
+
+<p>Data is transmitted over a secure connection using Transport Layer Security (TLS) and is processed by Google in accordance with its privacy policies:</p>
+
+<ul>
+  <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+
+  <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a></li>
+</ul>
+
+<p>Users can reset or delete their advertising identifier in Android settings (Settings → Privacy → Ads).</p>
+
+<p>Where consent is required by law, such as in the European Union, European Economic Area or United Kingdom, the app displays Google's consent form (User Messaging Platform, UMP). Users can change their consent choices through the "Ad Privacy" option in the app settings.</p>
+
+<p>We do not sell your data or share it with third parties other than the services listed above.</p>
+
+<p>The app developer does not receive personal user data from Google AdMob, only anonymized advertising impression and revenue statistics.</p>
 
 <h2>Security, retention and deletion</h2>
-<p>Data is transmitted over HTTPS. Address data is kept on the server while the address exists in the app; deleting an address removes it from the server subscriptions. To delete all your data, remove all addresses and uninstall the app. After uninstalling, the token and related data are removed from the server automatically shortly afterwards, once the server next tries to send a notification and Firebase reports the token as invalid. The server makes a daily database backup kept for 30 days, so deleted data may remain in backups for up to 30 days before being permanently erased.</p>
+
+<p>Data is transmitted over HTTPS. Address data is kept on the server while the address exists in the app; deleting an address removes it from the server subscriptions. To delete all your data stored on our server, remove all addresses and uninstall the app. After uninstalling, the token and related data are removed from the server automatically shortly afterwards, once the server next tries to send a notification and Firebase reports the token as invalid.</p>
+
+<p>The server makes a daily database backup kept for 30 days, so deleted data may remain in backups for up to 30 days before being permanently erased.</p>
+
+<p>Data collected by Google AdMob is not stored on the app's server. Such data is retained and deleted by Google in accordance with its privacy policy and data processing rules.</p>
 
 <h2>Children</h2>
+
 <p>The app is not directed to children under 13, and we do not knowingly collect their data.</p>
 
 <h2>Contact</h2>
+
 <p><a href="mailto:enegrycoordapp@gmail.com">enegrycoordapp@gmail.com</a></p>
 
 </body>
