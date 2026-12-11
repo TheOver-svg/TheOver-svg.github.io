@@ -14,7 +14,7 @@
 <body>
 
 <h1>Політика конфіденційності EnergyCoordinator</h1>
-<p class="muted">Набуває чинності: 5 грудня 2026 р.</p>
+<p class="muted">Набуває чинності: 11 грудня 2026 р.</p>
 
 <p>EnergyCoordinator — неофіційний застосунок, який показує графіки відключень світла та аварійні відключення за вашими адресами. Застосунок не пов'язаний з АТ «Хмельницькобленерго» та іншими енергокомпаніями і не є їхнім продуктом. Дані про графіки та відключення беруться з офіційного сайту АТ «Хмельницькобленерго» — <a href="https://hoe.com.ua">hoe.com.ua</a>. У цьому документі пояснено, які дані збирає застосунок, навіщо і як ними можна керувати.</p>
 
@@ -29,15 +29,47 @@
 
   <li><b>Токен push-сповіщень (Firebase Cloud Messaging)</b> і тип платформи (Android/iOS). Це випадковий ідентифікатор, за яким сервер надсилає сповіщення на ваш пристрій. Разом з ним сервер зберігає список ваших адрес і черг, на які ви підписані.</li>
 
+  <li><b>Аналітичні дані (Android):</b> інформація про використання функцій застосунку, сеанси, взаємодії та ідентифікатори, які обробляє Google Firebase Analytics. Докладніше — у розділі «Сторонні сервіси».</li>
+
   <li><b>Налаштування застосунку</b> (нагадування, тихий режим, мова, тема) і завантажені графіки зберігаються тільки на пристрої.</li>
 </ul>
 
-<p>Застосунок не запитує доступ до геолокації пристрою: адресу ви вводите самі. IP-адресу може обробляти Google AdMob для приблизного визначення вашого регіону.</p>
+<p>Застосунок не запитує доступ до геолокації пристрою: адресу ви вводите самі. IP-адресу можуть обробляти Google AdMob та Firebase Analytics для приблизного визначення вашого регіону.</p>
 
 <h2>Сторонні сервіси</h2>
 
 <ul>
   <li><b>Google Firebase Cloud Messaging</b> — доставка push-сповіщень.</li>
+
+  <li>
+    <b>Google Firebase Analytics (Google Analytics for Firebase)</b> — у версії застосунку для Android використовується для аналізу використання функцій, виявлення проблем під час першого запуску й додавання адрес та покращення зручності застосунку.
+
+    <p>Сервіс може збирати й обробляти такі дані:</p>
+
+    <ul>
+      <li>Перші відкриття застосунку, сеанси, тривалість взаємодії та інформацію про перегляди екранів.</li>
+
+      <li>Події взаємодії: етапи додавання адреси, успішне збереження або помилки збереження, перегляди графіків, додавання віджетів, увімкнення сповіщень та отримання винагороди за перегляд реклами.</li>
+
+      <li>Параметри подій, зокрема код регіону та постачальника електроенергії, тип екрана, віджета, дії або категорію помилки.</li>
+
+      <li>Ідентифікатор екземпляра застосунку (app instance ID), рекламний ідентифікатор Android, якщо він доступний і його збір дозволено, та технічну інформацію про пристрій і версію застосунку.</li>
+
+      <li>Приблизне місцезнаходження, визначене на основі IP-адреси.</li>
+    </ul>
+
+    <p>У власних аналітичних подіях ми не передаємо назви населених пунктів, вулиць, номери будинків, власні назви адрес або токени push-сповіщень.</p>
+
+    <p>Дані використовуються для аналітики та покращення застосунку. Вони надсилаються через захищене з'єднання до Google і обробляються відповідно до умов сервісу та політики конфіденційності Google.</p>
+
+    <ul>
+      <li><a href="https://policies.google.com/privacy">Політика конфіденційності Google</a></li>
+
+      <li><a href="https://firebase.google.com/support/privacy">Конфіденційність і безпека Firebase</a></li>
+
+      <li><a href="https://policies.google.com/technologies/partner-sites">Як Google використовує дані із сайтів і застосунків партнерів</a></li>
+    </ul>
+  </li>
 
   <li><b>Сайт енергокомпанії</b> (hoe.com.ua) — щоб визначити чергу та знайти адресу, сервер надсилає на цей сайт назву населеного пункту, вулицю й номер будинку, а також текст, який ви вводите під час пошуку населеного пункту чи вулиці. Токен та інші дані про ваш пристрій на цей сайт не передаються.</li>
 
@@ -90,7 +122,9 @@
 
 <p>Сервер щодня робить резервну копію бази даних і зберігає кожну копію 30 днів, тому видалені дані можуть залишатися в резервних копіях до 30 днів, після чого видаляються остаточно.</p>
 
-<p>Дані, зібрані Google AdMob, не зберігаються на сервері застосунку. Їх зберігання та видалення здійснюються Google відповідно до його політики конфіденційності та правил обробки даних.</p>
+<p>Дані, зібрані Google AdMob та Firebase Analytics, не зберігаються на сервері застосунку. Їх зберігання та видалення здійснюються відповідно до правил відповідних сервісів Google.</p>
+
+<p>Строк зберігання даних Firebase Analytics залежить від налаштувань ресурсу Google Analytics та правил сервісу. Видалення адреси або застосунку не означає автоматичного видалення раніше зібраних аналітичних даних.</p>
 
 <h2>Діти</h2>
 
@@ -107,7 +141,7 @@
 <hr>
 
 <h1>EnergyCoordinator Privacy Policy</h1>
-<p class="muted">Effective: December 5, 2026</p>
+<p class="muted">Effective: December 11, 2026</p>
 
 <p>EnergyCoordinator is an unofficial app that shows scheduled and emergency power outages for your addresses. It is not affiliated with or endorsed by JSC Khmelnytskoblenergo or any other energy company. Outage data is taken from the official website of JSC Khmelnytskoblenergo — <a href="https://hoe.com.ua">hoe.com.ua</a>.</p>
 
@@ -122,14 +156,44 @@
 
   <li><b>Push notification token (Firebase Cloud Messaging)</b> and platform (Android/iOS), stored on the server together with your addresses and subscribed queues so that notifications can be delivered.</li>
 
+  <li><b>Analytics data (Android):</b> app feature usage, sessions, interactions and identifiers processed by Google Firebase Analytics. See "Third-party services" for details.</li>
+
   <li><b>App settings</b> (reminders, quiet hours, language, theme) and downloaded schedules stay on the device only.</li>
 </ul>
 
-<p>The app does not request access to your device's location; you enter addresses yourself. Your IP address may be processed by Google AdMob to determine your approximate geographical region.</p>
+<p>The app does not request access to your device's location; you enter addresses yourself. Your IP address may be processed by Google AdMob and Firebase Analytics to determine your approximate geographical region.</p>
 
 <h2>Third-party services</h2>
 
 <p>Google Firebase Cloud Messaging (notifications); the energy company's website (hoe.com.ua), to which our server sends the settlement, street and house number, plus the text you type when searching for a settlement or street, in order to determine your queue and look up addresses (no token or other device data is sent to this website); a third-party hosting provider for our server; and Monobank (the optional "Donate via Monobank" link opens Monobank's page in a browser; donations unlock nothing in the app and payment data is handled by Monobank).</p>
+
+<p><b>Google Firebase Analytics (Google Analytics for Firebase)</b> — the Android version uses this service to analyze feature usage, identify difficulties during onboarding and address setup, and improve the user experience.</p>
+
+<p>The service may collect and process the following data:</p>
+
+<ul>
+  <li>First app opens, sessions, engagement duration and screen views.</li>
+
+  <li>Interaction events: address setup steps, successful address saves or save errors, schedule views, widget additions, notification enablement and completion of rewarded advertising.</li>
+
+  <li>Event parameters such as region and electricity provider codes, screen, widget or action types, and error categories.</li>
+
+  <li>App instance identifiers, the Android advertising identifier where available and its collection is permitted, and technical information about the device and app version.</li>
+
+  <li>Approximate location derived from the IP address.</li>
+</ul>
+
+<p>Our custom analytics events do not include settlement names, street names, house numbers, user-defined address labels or push notification tokens.</p>
+
+<p>The data is used for analytics and app improvement. It is transmitted securely to Google and processed in accordance with Google's service terms and privacy policy.</p>
+
+<ul>
+  <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+
+  <li><a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a></li>
+
+  <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a></li>
+</ul>
 
 <p><b>Google AdMob (Google Mobile Ads SDK)</b> — the app displays a banner advertisement at the bottom of the screen and optional rewarded advertisements that users may choose to watch before adding an additional address.</p>
 
@@ -169,15 +233,21 @@
 
 <p>The server makes a daily database backup kept for 30 days, so deleted data may remain in backups for up to 30 days before being permanently erased.</p>
 
-<p>Data collected by Google AdMob is not stored on the app's server. Such data is retained and deleted by Google in accordance with its privacy policy and data processing rules.</p>
+<p>Data collected by Google AdMob and Firebase Analytics is not stored on the app's server. Retention and deletion are governed by the applicable Google service policies.</p>
+
+<p>Firebase Analytics data retention depends on the Google Analytics property settings and service policies. Removing an address or uninstalling the app does not automatically delete previously collected analytics data.</p>
 
 <h2>Children</h2>
 
 <p>The app is not directed to children under 13, and we do not knowingly collect their data.</p>
 
+<h2>Changes to this policy</h2>
+
+<p>If this policy changes, we will update this page and the effective date shown above.</p>
+
 <h2>Contact</h2>
 
-<p><a href="mailto:enegrycoordapp@gmail.com">enegrycoordapp@gmail.com</a></p>
+<p>For privacy-related questions: <a href="mailto:enegrycoordapp@gmail.com">enegrycoordapp@gmail.com</a></p>
 
 </body>
 </html>
